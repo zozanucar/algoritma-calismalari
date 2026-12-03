@@ -17,7 +17,7 @@ Her soru için `SABLON.md` dosyası kopyalanıp doldurulur.
 
 | # | Soru | Konu | Zorluk | Dil |
 |---|------|------|--------|-----|
-|   |      |      |        |     |
+| 001 | [İkili Arama](cozumler/001-ikili-arama) | Arama | Kolay | Python |
 
 ## 🛠️ Kullandığım kaynaklar
 
