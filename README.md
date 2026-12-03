@@ -1,0 +1,25 @@
+# 🧩 Algoritma Çalışmaları
+
+Her gün en az bir algoritma veya veri yapısı sorusu çözüp buraya ekliyorum. Amacım problem çözme becerimi geliştirmek ve düzenli çalışma alışkanlığı kazanmak.
+
+## 📁 Klasör yapısı
+
+```
+cozumler/
+  001-soru-adi/
+    cozum.py      # Çözüm kodu
+    README.md     # Soru, çözüm fikri ve karmaşıklık analizi
+```
+
+Her soru için `SABLON.md` dosyası kopyalanıp doldurulur.
+
+## 📊 Çözülen sorular
+
+| # | Soru | Konu | Zorluk | Dil |
+|---|------|------|--------|-----|
+|   |      |      |        |     |
+
+## 🛠️ Kullandığım kaynaklar
+
+- [LeetCode](https://leetcode.com)
+- [HackerRank](https://www.hackerrank.com)

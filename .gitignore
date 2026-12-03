@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Java
+*.class
+
+# C / C++
+*.o
+*.exe
+a.out
+
+# Editör ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
