@@ -11,7 +11,7 @@ cozumler/
     README.md     # Soru, çözüm fikri ve karmaşıklık analizi
 ```
 
-Her soru için `SABLON.md` dosyası kopyalanıp doldurulur.
+Her soru için `SABLON.md` dosyası kopyalanıp doldurulur. Takip ettiğim program: [30 Günlük Plan](PLAN.md)
 
 ## 📊 Çözülen sorular
 
