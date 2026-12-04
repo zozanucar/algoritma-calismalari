@@ -13,7 +13,7 @@ Amaç: Döngü, koşul ve listelerle rahat çalışmak. Sözlük (dictionary) ve
 | Gün | Soru | Konu | Zorluk | Durum |
 |---|---|---|---|---|
 | 1 | [704 - Binary Search](https://leetcode.com/problems/binary-search/) | İkili arama | 🟢 | ✅ |
-| 2 | [1 - Two Sum](https://leetcode.com/problems/two-sum/) | Sözlük (hash map) | 🟢 | ⬜ |
+| 2 | [1 - Two Sum](https://leetcode.com/problems/two-sum/) | Sözlük (hash map) | 🟢 | ✅ |
 | 3 | [125 - Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Metin, iki işaretçi | 🟢 | ⬜ |
 | 4 | [217 - Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Küme (set) | 🟢 | ⬜ |
 | 5 | [242 - Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Harf sayma | 🟢 | ⬜ |

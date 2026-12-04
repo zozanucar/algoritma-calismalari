@@ -18,6 +18,7 @@ Her soru için `SABLON.md` dosyası kopyalanıp doldurulur. Takip ettiğim progr
 | # | Soru | Konu | Zorluk | Dil |
 |---|------|------|--------|-----|
 | 001 | [İkili Arama](cozumler/001-ikili-arama) | Arama | Kolay | Python |
+| 002 | [İki Toplam](cozumler/002-iki-toplam) | Sözlük | Kolay | Python |
 
 ## 🛠️ Kullandığım kaynaklar
 
