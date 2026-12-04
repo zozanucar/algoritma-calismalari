@@ -1,26 +1,26 @@
-def ikili_arama(liste, hedef):
-    """Sıralı listede hedefi arar. Bulursa indeksini, bulamazsa -1 döndürür."""
-    sol = 0
-    sag = len(liste) - 1
+def binary_search(nums, target):
+    """Searches for target in a sorted list. Returns its index, or -1 if not found."""
+    left = 0
+    right = len(nums) - 1
 
-    while sol <= sag:
-        orta = (sol + sag) // 2
+    while left <= right:
+        mid = (left + right) // 2
 
-        if liste[orta] == hedef:
-            return orta            # bulduk
-        elif liste[orta] < hedef:
-            sol = orta + 1         # hedef sağda, sol yarıyı at
+        if nums[mid] == target:
+            return mid             # found it
+        elif nums[mid] < target:
+            left = mid + 1         # target is on the right, drop the left half
         else:
-            sag = orta - 1         # hedef solda, sağ yarıyı at
+            right = mid - 1        # target is on the left, drop the right half
 
-    return -1                      # arama alanı bitti, hedef yok
+    return -1                      # search space is empty, target not found
 
 
 if __name__ == "__main__":
-    sayilar = [3, 8, 12, 17, 23, 31, 40, 52, 66, 79]
+    numbers = [3, 8, 12, 17, 23, 31, 40, 52, 66, 79]
 
-    print(ikili_arama(sayilar, 31))   # 5
-    print(ikili_arama(sayilar, 3))    # 0  (ilk eleman)
-    print(ikili_arama(sayilar, 79))   # 9  (son eleman)
-    print(ikili_arama(sayilar, 25))   # -1 (listede yok)
-    print(ikili_arama([], 5))         # -1 (boş liste)
+    print(binary_search(numbers, 31))   # 5
+    print(binary_search(numbers, 3))    # 0  (first element)
+    print(binary_search(numbers, 79))   # 9  (last element)
+    print(binary_search(numbers, 25))   # -1 (not in list)
+    print(binary_search([], 5))         # -1 (empty list)

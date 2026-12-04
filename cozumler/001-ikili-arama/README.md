@@ -12,15 +12,15 @@ Küçükten büyüğe sıralı bir sayı listesi ve bir hedef sayı veriliyor. H
 
 Sözlükte kelime aramak gibi: listeyi baştan tek tek taramak yerine ortadaki elemana bakılır.
 
-1. `sol` listenin başını, `sag` sonunu gösterir.
+1. `left` listenin başını, `right` sonunu gösterir.
 2. Ortadaki eleman hedefse indeksi döndürülür.
-3. Ortadaki eleman hedeften küçükse hedef sağ yarıdadır, `sol = orta + 1` yapılır.
-4. Büyükse hedef sol yarıdadır, `sag = orta - 1` yapılır.
-5. `sol`, `sag`'ı geçerse bakılacak alan kalmamıştır, `-1` döndürülür.
+3. Ortadaki eleman hedeften küçükse hedef sağ yarıdadır, `left = mid + 1` yapılır.
+4. Büyükse hedef sol yarıdadır, `right = mid - 1` yapılır.
+5. `left`, `right`'ı geçerse bakılacak alan kalmamıştır, `-1` döndürülür.
 
 **Örnek:** `[3, 8, 12, 17, 23, 31, 40, 52, 66, 79]` içinde 31 aranıyor.
 
-| Adım | sol | sag | orta | liste[orta] | Karar |
+| Adım | left | right | mid | nums[mid] | Karar |
 |---|---|---|---|---|---|
 | 1 | 0 | 9 | 4 | 23 | 31 > 23 → sağa git |
 | 2 | 5 | 9 | 7 | 52 | 31 < 52 → sola git |
@@ -29,10 +29,10 @@ Sözlükte kelime aramak gibi: listeyi baştan tek tek taramak yerine ortadaki e
 ## Karmaşıklık
 
 - **Zaman:** O(log n). Her adımda arama alanı yarıya iniyor. 1 milyon elemanda en fazla 20 adım.
-- **Bellek:** O(1). Sadece `sol`, `sag`, `orta` değişkenleri kullanılıyor.
+- **Bellek:** O(1). Sadece `left`, `right`, `mid` değişkenleri kullanılıyor.
 
 ## Öğrendiğim şey
 
-- Döngü koşulu `sol <= sag` olmalı. `<` yazılırsa tek eleman kaldığında ona bakılmadan çıkılır.
-- `sol = orta` değil `orta + 1` olmalı, yoksa bazı durumlarda sonsuz döngü oluşur.
+- Döngü koşulu `left <= right` olmalı. `<` yazılırsa tek eleman kaldığında ona bakılmadan çıkılır.
+- `left = mid` değil `mid + 1` olmalı, yoksa bazı durumlarda sonsuz döngü oluşur.
 - İkili arama sadece **sıralı** listede çalışır.
