@@ -19,6 +19,7 @@ Her soru için `SABLON.md` dosyası kopyalanıp doldurulur. Takip ettiğim progr
 |---|------|------|--------|-----|
 | 001 | [İkili Arama](cozumler/001-ikili-arama) | Arama | Kolay | Python |
 | 002 | [İki Toplam](cozumler/002-iki-toplam) | Sözlük | Kolay | Python |
+| 003 | [Geçerli Palindrom](cozumler/003-palindrom) | İki işaretçi | Kolay | Python |
 
 ## 🛠️ Kullandığım kaynaklar
 
