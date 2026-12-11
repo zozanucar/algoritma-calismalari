@@ -17,8 +17,8 @@ Amaç: Döngü, koşul ve listelerle rahat çalışmak. Sözlük (dictionary) ve
 | 3 | [125 - Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Metin, iki işaretçi | 🟢 | ✅ |
 | 4 | [217 - Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Küme (set) | 🟢 | ✅ |
 | 5 | [242 - Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Harf sayma | 🟢 | ✅ |
-| 6 | [121 - Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Tek geçişte en iyi değer | 🟢 | ⬜ |
-| 7 | [283 - Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Yerinde (in-place) değiştirme | 🟢 | ⬜ |
+| 6 | [121 - Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Tek geçişte en iyi değer | 🟢 | ✅ |
+| 7 | [283 - Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Yerinde (in-place) değiştirme | 🟢 | ✅ |
 
 ## 2. Hafta: Teknikler (iki işaretçi, kayan pencere, yığın)
 

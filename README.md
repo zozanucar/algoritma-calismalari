@@ -22,6 +22,8 @@ Her soru için `SABLON.md` dosyası kopyalanıp doldurulur. Takip ettiğim progr
 | 003 | [Geçerli Palindrom](cozumler/003-palindrom) | İki işaretçi | Kolay | Python |
 | 004 | [Tekrar Eden Eleman](cozumler/004-tekrar-eden) | Küme | Kolay | Python |
 | 005 | [Geçerli Anagram](cozumler/005-anagram) | Harf sayma | Kolay | Python |
+| 006 | [Hisse Alım-Satımı](cozumler/006-hisse-alim-satim) | Tek geçiş | Kolay | Python |
+| 007 | [Sıfırları Sona Taşı](cozumler/007-sifirlari-tasi) | İki işaretçi | Kolay | Python |
 
 ## 🛠️ Kullandığım kaynaklar
 
