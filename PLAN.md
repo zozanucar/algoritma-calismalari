@@ -26,7 +26,7 @@ Amaç: Tekrar tekrar karşına çıkacak çözüm kalıplarını öğrenmek. İl
 
 | Gün | Soru | Konu | Zorluk | Durum |
 |---|---|---|---|---|
-| 8 | [344 - Reverse String](https://leetcode.com/problems/reverse-string/) | İki işaretçi | 🟢 | ⬜ |
+| 8 | [344 - Reverse String](https://leetcode.com/problems/reverse-string/) | İki işaretçi | 🟢 | ✅ |
 | 9 | [88 - Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | İki işaretçi, sıralı birleştirme | 🟢 | ⬜ |
 | 10 | [20 - Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Yığın (stack) | 🟢 | ⬜ |
 | 11 | [3 - Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Kayan pencere (sliding window) | 🟡 | ⬜ |
