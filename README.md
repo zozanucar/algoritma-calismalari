@@ -25,6 +25,7 @@ Her soru için `SABLON.md` dosyası kopyalanıp doldurulur. Takip ettiğim progr
 | 006 | [Hisse Alım-Satımı](cozumler/006-hisse-alim-satim) | Tek geçiş | Kolay | Python |
 | 007 | [Sıfırları Sona Taşı](cozumler/007-sifirlari-tasi) | İki işaretçi | Kolay | Python |
 | 008 | [Metni Ters Çevir](cozumler/008-ters-cevir) | İki işaretçi | Kolay | Python |
+| 009 | [Sıralı Dizileri Birleştir](cozumler/009-sirali-birlestir) | İki işaretçi | Kolay | Python |
 
 ## 🛠️ Kullandığım kaynaklar
 
