@@ -26,6 +26,10 @@ Her soru için `SABLON.md` dosyası kopyalanıp doldurulur. Takip ettiğim progr
 | 007 | [Sıfırları Sona Taşı](cozumler/007-sifirlari-tasi) | İki işaretçi | Kolay | Python |
 | 008 | [Metni Ters Çevir](cozumler/008-ters-cevir) | İki işaretçi | Kolay | Python |
 | 009 | [Sıralı Dizileri Birleştir](cozumler/009-sirali-birlestir) | İki işaretçi | Kolay | Python |
+| 010 | [Geçerli Parantez](cozumler/010-gecerli-parantez) | Yığın | Kolay | Python |
+| 011 | [Tekrarsız En Uzun Alt Metin](cozumler/011-tekrarsiz-alt-metin) | Kayan pencere | Orta | Python |
+| 012 | [Anagram Grupları](cozumler/012-anagram-gruplari) | Sözlük ile gruplama | Orta | Python |
+| 013 | [En Çok Su Alan Kap](cozumler/013-en-cok-su) | İki işaretçi | Orta | Python |
 
 ## 🛠️ Kullandığım kaynaklar
 
